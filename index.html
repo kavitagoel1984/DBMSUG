@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Database Management System | BBA(CAM) Semester IV</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700&family=Noto+Sans+Devanagari:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#12355b;--maroon:#7a1f2b;--bg:#f5f7fa;--ink:#1c2430;--line:#c5cedb}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;font:16px/1.6 "Noto Sans","Noto Sans Devanagari",sans-serif;background:var(--bg);color:var(--ink)}
+nav{position:sticky;top:0;z-index:2;display:flex;gap:4px;overflow-x:auto;background:var(--navy);padding:8px}
+nav a,nav button{white-space:nowrap;color:#fff;background:none;border:0;padding:8px 10px;font:inherit;text-decoration:none}
+nav button{border:1px solid #fff;border-radius:4px;margin-left:auto;cursor:pointer}
+a{color:var(--navy)}
+:focus-visible{outline:3px solid #d98a00;outline-offset:2px}
+header,section,footer{max-width:960px;margin:auto;padding:24px 16px}
+h1{color:var(--navy);font-size:clamp(1.8rem,6vw,2.8rem);line-height:1.2;margin:0}
+h2{color:var(--maroon);border-bottom:2px solid var(--navy);padding-bottom:4px}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:#fff}
+th,td{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}
+thead th{background:var(--navy);color:#fff}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.card{background:#fff;border:1px solid var(--line);border-top:4px solid var(--maroon);border-radius:6px;padding:14px}
+.card h3{margin:0 0 6px}
+.note{background:#fff;border-left:5px solid var(--maroon);padding:12px 16px}
+footer{font-size:.9rem;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<nav aria-label="Main">
+<a href="#home" data-hi="होम">Home</a>
+<a href="#outcomes" data-hi="परिणाम">Outcomes</a>
+<a href="#plan" data-hi="कार्य योजना">Work Plan</a>
+<a href="#calendar" data-hi="कैलेंडर">Calendar</a>
+<a href="#materials" data-hi="अध्ययन सामग्री">Materials</a>
+<a href="#assessment" data-hi="मूल्यांकन">Assessment</a>
+<a href="#contact" data-hi="संपर्क">Contact</a>
+<button id="lang" type="button">हिन्दी</button>
+</nav>
+<main>
+<header id="home">
+<h1 data-hi="डेटाबेस मैनेजमेंट सिस्टम">Database Management System</h1>
+<p data-hi="डेटा को व्यवस्थित करें, डिज़ाइन करें और उससे सही प्रश्न पूछें।">Organise data, design it well, and ask it the right questions.</p>
+<p>DAV Institute of Management, Faridabad · Maharshi Dayanand University, Rohtak<br>BBA(CAM) · Semester IV · 26IMSC404DS04 · Regulation R2023 · L-T-P 3-0-1</p>
+<div class="grid">
+<div class="card"><h3>Dr. Kavita Goel</h3>Assistant Professor, BBA(CAM)<br><a href="mailto:kavitadavim@gmail.com">kavitadavim@gmail.com</a></div>
+<div class="card"><h3 data-hi="घोषणा">Announcement</h3><span data-hi="कक्षाएँ 1 फ़रवरी 2027 से शुरू होंगी।">Classes begin on 1 February 2027.</span></div>
+</div>
+</header>
+
+<section id="outcomes">
+<h2 data-hi="पाठ्यक्रम परिणाम">Course outcomes</h2>
+<div class="scroll"><table>
+<thead><tr><th scope="col">CO</th><th scope="col" data-hi="कथन">Statement</th><th scope="col" data-hi="ब्लूम स्तर">Bloom level</th><th scope="col">PO / PSO (proposed)</th></tr></thead>
+<tbody>
+<tr><th scope="row">CO1</th><td>Differentiate between traditional file systems and modern database systems, and understand their advantages and applications.</td><td>L4 Analyse</td><td>PO1, PO2; PSO1</td></tr>
+<tr><th scope="row">CO2</th><td>Define key database terminologies, features and classifications, and explain their relevance in data management.</td><td>L2 Understand</td><td>PO1; PSO1</td></tr>
+<tr><th scope="row">CO3</th><td>Analyse information requirements and design conceptual models using entity-relationship diagrams and data dictionaries.</td><td>L6 Create</td><td>PO2, PO3; PSO2</td></tr>
+<tr><th scope="row">CO4</th><td>Demonstrate an understanding of the relational model and apply normalisation techniques in database design.</td><td>L3 Apply</td><td>PO2, PO3; PSO2</td></tr>
+<tr><th scope="row">CO5</th><td>Implement a relational database schema using SQL and DBMS tools, and understand database system architecture and recovery methods.</td><td>L3 Apply</td><td>PO3, PO5; PSO2</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="plan">
+<h2 data-hi="साप्ताहिक कार्य योजना">Weekly work plan</h2>
+<p data-hi="हर सप्ताह 3 व्याख्यान और 2 घंटे प्रयोगशाला।">Each week: 3 lecture hours and 2 lab hours.</p>
+<div class="scroll"><table>
+<thead><tr><th scope="col" data-hi="सप्ताह">Week</th><th scope="col" data-hi="इकाई / विषय">Unit / topic</th><th scope="col" data-hi="घंटे">Hours</th><th scope="col">CO</th><th scope="col" data-hi="शिक्षण विधि">T-L method</th><th scope="col" data-hi="गतिविधि">Activity</th></tr></thead>
+<tbody id="weeks"></tbody></table></div>
+</section>
+
+<section id="calendar">
+<h2 data-hi="मूल्यांकन कैलेंडर">Assessment calendar</h2>
+<p class="note" id="next" role="status"></p>
+<div class="scroll"><table>
+<thead><tr><th scope="col" data-hi="तारीख">Date</th><th scope="col" data-hi="कार्यक्रम">Event</th></tr></thead>
+<tbody id="dates"></tbody></table></div>
+<p data-hi="तारीखें अस्थायी हैं।">Dates are tentative.</p>
+</section>
+
+<section id="materials">
+<h2 data-hi="अध्ययन सामग्री">Materials</h2>
+<div class="grid">
+<div class="card"><h3>Unit I: Introduction to DBMS</h3><p>Concepts, objectives, structure, entities, schemas, DBA</p>
+<a href="#" aria-label="Unit 1 notes">Notes</a> <!-- ADD LINK --> | <a href="#" aria-label="Unit 1 slides">Slides</a> <!-- ADD LINK --></div>
+<div class="card"><h3>Unit II: RDBMS and SQL</h3><p>Modelling life cycle, keys, normal forms, SQL, pitfalls, OODBMS</p>
+<a href="#" aria-label="Unit 2 notes">Notes</a> <!-- ADD LINK --> | <a href="#" aria-label="Unit 2 slides">Slides</a> <!-- ADD LINK --></div>
+<div class="card"><h3>Unit III: Data modelling</h3><p>Hierarchical, network and relational models, queries, security</p>
+<a href="#" aria-label="Unit 3 notes">Notes</a> <!-- ADD LINK --> | <a href="#" aria-label="Unit 3 slides">Slides</a> <!-- ADD LINK --></div>
+<div class="card"><h3>Unit IV: System architecture</h3><p>Centralised, client-server, parallel, distributed, recovery, remote backup</p>
+<a href="#" aria-label="Unit 4 notes">Notes</a> <!-- ADD LINK --> | <a href="#" aria-label="Unit 4 slides">Slides</a> <!-- ADD LINK --></div>
+</div>
+</section>
+
+<section id="assessment">
+<h2 data-hi="असाइनमेंट और क्विज़ (20%)">Assignments and quizzes (20%)</h2>
+<div class="scroll"><table>
+<thead><tr><th scope="col" data-hi="घटक">Component</th><th scope="col">CO</th><th scope="col" data-hi="भार">Weight</th><th scope="col" data-hi="लिंक">Link</th></tr></thead>
+<tbody>
+<tr><td>Quiz 1</td><td>CO1, CO2</td><td>5%</td><td><a href="#">Open quiz 1</a> <!-- ADD LINK --></td></tr>
+<tr><td>Assignment 1: ER diagram and data dictionary</td><td>CO3</td><td>5%</td><td><a href="#">Open assignment 1</a> <!-- ADD LINK --></td></tr>
+<tr><td>Quiz 2</td><td>CO4</td><td>5%</td><td><a href="#">Open quiz 2</a> <!-- ADD LINK --></td></tr>
+<tr><td>Assignment 2: SQL schema and queries</td><td>CO5</td><td>5%</td><td><a href="#">Open assignment 2</a> <!-- ADD LINK --></td></tr>
+</tbody></table></div>
+<p data-hi="असाइनमेंट रूब्रिक: शुद्धता 50%, डिज़ाइन 30%, प्रस्तुति और समय पर जमा करना 20%।">Assignment rubric: correctness 50%, design 30%, presentation and timely submission 20%.</p>
+</section>
+
+<section id="contact">
+<h2 data-hi="संपर्क">Contact</h2>
+<p data-hi="समय: सुबह 9:00 से शाम 4:00 बजे तक">Hours: 9:00 am to 4:00 pm</p>
+<p><a href="mailto:kavitadavim@gmail.com">kavitadavim@gmail.com</a></p>
+</section>
+</main>
+<footer>© 2026 Dr. Kavita Goel | Built with AI assistance (Claude) | Last updated 24 December 2026</footer>
+
+<script>
+const plan=[
+['I','Database concept, objectives, advantages, limitations','CO1','Lecture, discussion','Compare file system and DBMS'],
+['I','Structure and functions of DBMS, DBA','CO2','Lecture, case study','Map the roles of a DBA'],
+['I','Entities, attributes, schema, sub-schema','CO2, CO3','Demonstration','Identify college entities'],
+['II','RDBMS terms, design goals, modelling life cycle, ER model','CO3, CO4','Problem-based learning','Draw a library ER diagram'],
+['II','Keys and data dictionary','CO3, CO4','Worked examples','Find keys in sample tables'],
+['II','Normalisation: 1NF, 2NF, 3NF, BCNF','CO4','Guided practice','Normalise a billing table'],
+['II','SQL: DDL and DML, RDBMS pitfalls, OODBMS','CO5','Lab demonstration','Create and fill tables'],
+['III','Data models: hierarchical and network','CO2','Lecture, visuals','Model comparison chart'],
+['III','Relational model and queries','CO4, CO5','Lab practice','SELECT, joins, grouping'],
+['III','Database security','CO5','Case discussion','GRANT and REVOKE exercise'],
+['IV','Centralised and client-server systems','CO5','Flipped class','Architecture diagrams'],
+['IV','Parallel and distributed systems','CO5','Group learning','Short group presentation'],
+['IV','Recovery, remote backup, revision','CO5','Scenario analysis','Plan a recovery']];
+const events=[
+['2027-02-01','Classes begin','कक्षाएँ शुरू'],
+['2027-02-19','Quiz 1','क्विज़ 1'],
+['2027-03-05','Assignment 1 due','असाइनमेंट 1 जमा करने की तारीख'],
+['2027-04-02','Quiz 2','क्विज़ 2'],
+['2027-04-16','Assignment 2 due','असाइनमेंट 2 जमा करने की तारीख'],
+['2027-04-30','Last teaching day','अंतिम शिक्षण दिवस']];
+let hi=false;
+const $=id=>document.getElementById(id);
+const fmt=d=>new Date(d+'T00:00').toLocaleDateString(hi?'hi-IN':'en-IN',{day:'numeric',month:'long',year:'numeric'});
+function render(){
+  $('weeks').innerHTML=plan.map((w,i)=>`<tr><th scope="row">${i+1}<br><small>${fmt(new Date(Date.UTC(2027,1,1+7*i)).toISOString().slice(0,10))}</small></th><td><b>Unit ${w[0]}</b>: ${w[1]}</td><td>3L + 2P</td><td>${w[2]}</td><td>${w[3]}</td><td>${w[4]}</td></tr>`).join('');
+  $('dates').innerHTML=events.map(e=>`<tr><td>${fmt(e[0])}</td><td>${e[hi?2:1]}</td></tr>`).join('');
+  const today=new Date().toLocaleDateString('en-CA');
+  const n=events.slice(1,5).find(e=>e[0]>=today);
+  $('next').textContent=n?(hi?'अगली समय-सीमा: ':'Next deadline: ')+n[hi?2:1]+', '+fmt(n[0]):(hi?'कोई समय-सीमा बाकी नहीं है।':'No deadlines remaining.');
+}
+$('lang').onclick=()=>{
+  hi=!hi;
+  document.documentElement.lang=hi?'hi':'en';
+  document.querySelectorAll('[data-hi]').forEach(el=>{
+    el.dataset.en=el.dataset.en||el.textContent;
+    el.textContent=hi?el.dataset.hi:el.dataset.en;
+  });
+  $('lang').textContent=hi?'English':'हिन्दी';
+  render();
+};
+render();
+</script>
+</body>
+</html>
